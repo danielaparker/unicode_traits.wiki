@@ -18,5 +18,5 @@ Validates the characters in the range, defined by [first, last).
 
 Parameter|Description
 ------------------------------------|------------------------------
-first, last | the range of characters to validate.
-flags       | manages whether validation is `strict` or `lenient`.
+first, last | [Input iterators](http://en.cppreference.com/w/cpp/concept/InputIterator) that demarcate the range of characters to validate. 
+flags       | Manages whether validation is `strict` or `lenient`.
