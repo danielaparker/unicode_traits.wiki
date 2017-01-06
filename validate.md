@@ -23,4 +23,4 @@ flags       | Manages whether validation is `strict` or `lenient`.
 
 ### Return value
 
-An [std::pair](http://en.cppreference.com/w/cpp/utility/pair) that contains a [uni_errc](uni_errc) error code and an iterator that points to a location in the range [first,last] where validation stopped. 
+An [std::pair](http://en.cppreference.com/w/cpp/utility/pair) that contains a [uni_errc](uni_errc) error code and an iterator that points to the location in the range [first,last] where validation stopped. 
