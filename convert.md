@@ -5,7 +5,7 @@ unicons::convert
 ### Header
 ```c++
 #include <unicode_traits.hpp>
-
+------------------------------------------
 template <class InputIt,class OutputIt>
 std::pair<uni_errc,InputIt> convert(InputIt first, InputIt last, OutputIt d_first, 
                                     conv_flags flags = conv_flags::strict) 
