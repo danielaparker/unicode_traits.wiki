@@ -18,6 +18,6 @@ Converts the characters in the range, defined by [first, last), to another range
 
 Parameter|Description
 ------------------------------------|------------------------------
-first, last | [Input iterators](http://en.cppreference.com/w/cpp/concept/InputIterator) that demarcate the range of characters to convert. 
-target     | [Output iterator](http://en.cppreference.com/w/cpp/concept/OutputIterator) to the beginning of the target range.
+first, last | [Input iterators](http://en.cppreference.com/w/cpp/concept/InputIterator) that demarcate the range of values to convert. The value type may be any integral type, signed or unsigned, with size in bits of 8, 16 or 32. 
+target     | [Output iterator](http://en.cppreference.com/w/cpp/concept/OutputIterator) to the beginning of the target range. The value type may be any integral type, signed or unsigned, with size in bits of 8, 16 or 32. 
 flags       | Manages whether validation is `strict` or `lenient`.
