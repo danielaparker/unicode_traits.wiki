@@ -20,5 +20,4 @@ Parameter|Description
 ------------------------------------|------------------------------
 first, last | the range of characters to copy.
 d_first     | the beginning of the destination range.
-flags       | manages whether conversion is `strict` or `lenient`.
-
+flags       | manages whether validation is `strict` or `lenient`.
