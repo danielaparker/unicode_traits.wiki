@@ -11,7 +11,7 @@ unicons::convert
 ### Synopsis
 ```c++
 template <class InputIt,class OutputIt>
-std::pair<uni_errc,InputIt> convert(InputIt first, InputIt last, OutputIt d_first, 
+std::pair<uni_errc,InputIt> convert(InputIt first, InputIt last, OutputIt target, 
                                     conv_flags flags = conv_flags::strict) 
 ```
 Converts the characters in the range, defined by [first, last), to another range beginning at d_first.
@@ -19,5 +19,5 @@ Converts the characters in the range, defined by [first, last), to another range
 Parameter|Description
 ------------------------------------|------------------------------
 first, last | the range of characters to copy.
-d_first     | the beginning of the destination range.
+target     | the beginning of the destination range.
 flags       | manages whether validation is `strict` or `lenient`.
