@@ -12,8 +12,6 @@ std::pair<uni_errc,InputIt> convert(InputIt first, InputIt last, OutputIt d_firs
 ```
 Converts the characters in the range, defined by [first, last), to another range beginning at d_first.
 
-### Parameters
-
 Parameter|Description
 ------------------------------------|------------------------------
 first, last | the range of characters to copy.
