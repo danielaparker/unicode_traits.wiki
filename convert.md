@@ -1,4 +1,3 @@
-```c++
 unicons::convert
 ```
 
