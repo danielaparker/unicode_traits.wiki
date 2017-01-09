@@ -24,4 +24,4 @@ The source encoding scheme is assumed to be one-to-one with the character width,
 
 ### Return value
 
-`true` if the character is a UTF-16 surrogate code point, false otherwise.
+`true` if the character is a UTF-16 surrogate value, false otherwise.
