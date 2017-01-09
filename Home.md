@@ -8,3 +8,5 @@ The `unicode_traits` classes and functions are in namespace `unicons`.
 
 [convert](convert)  
 [validate](validate)  
+[u8_length](u8_length)  
+[u32_length](u32_length)  
