@@ -10,3 +10,4 @@ The `unicode_traits` classes and functions are in namespace `unicons`.
 [validate](validate)  
 [u8_length](u8_length)  
 [u32_length](u32_length)  
+[sequence_at](sequence_at)  
