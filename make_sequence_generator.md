@@ -18,7 +18,7 @@ sequence_generator<Iterator> make_sequence_generator(Iterator first, Iterator la
 
 Parameter   |Description
 ------------|------------------------------
-first, last | [Input iterators](http://en.cppreference.com/w/cpp/concept/InputIterator) that demarcate the range of characters to validate. The character type may be any integral type, signed or unsigned, with size in bits of 8, 16 or 32. 
+first, last | [Input iterators](http://en.cppreference.com/w/cpp/concept/InputIterator) that demarcate the range of characters over which to generate sequences. The character type may be any integral type, signed or unsigned, with size in bits of 8, 16 or 32. 
 
 ### Return value
 
