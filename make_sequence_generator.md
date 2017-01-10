@@ -23,3 +23,24 @@ first, last | [Input iterators](http://en.cppreference.com/w/cpp/concept/InputIt
 ### Return value
 
 A [sequence_generator](sequence_generator) that can be used to generate character sequences and corresponding codepoints.
+
+## Examples
+
+### Reading UTF-8 sequences
+
+```c++
+std::string source = "Hi \xf0\x9f\x99\x82"; // U+1F642
+
+auto g = make_sequence_generator(source.begin(),source.end());
+
+while (!g.done())
+{
+    auto sequence = g.get();
+    uint32_t cp = g.get_codepoint();    
+}
+```
+
+H   
+i   
+
+&#128578;
