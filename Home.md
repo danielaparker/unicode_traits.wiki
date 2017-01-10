@@ -11,12 +11,13 @@ The `unicode_traits` classes and functions are in namespace `unicons`.
 
 ### Functions
 
-[convert](convert) 
-[detect_encoding](detect_encoding) 
-[is_high_surrogate](is_high_surrogate) 
-[is_low_surrogate](is_low_surrogate) 
-[is_surrogate](is_surrogate) 
-[sequence_at](sequence_at) 
-[u32_length](u32_length)  
-[u8_length](u8_length)  
-[validate](validate)  
+[convert](convert)  
+[detect_encoding](detect_encoding)  
+[is_high_surrogate](is_high_surrogate)  
+[is_low_surrogate](is_low_surrogate)  
+[is_surrogate](is_surrogate)  
+[sequence_at](sequence_at)  
+[u32_length](u32_length)   
+[u8_length](u8_length)   
+[validate](validate)   
+
