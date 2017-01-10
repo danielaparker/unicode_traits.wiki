@@ -2,8 +2,8 @@ The `unicode_traits` classes and functions are in namespace `unicons`.
 
 ### Enumerations
 
-[conv_errc](conv_errc)
-[encoding](encoding)
+[conv_errc](conv_errc)  
+[encoding](encoding)  
 
 ### Classes
 
@@ -20,4 +20,3 @@ The `unicode_traits` classes and functions are in namespace `unicons`.
 [u32_length](u32_length)   
 [u8_length](u8_length)   
 [validate](validate)   
-
