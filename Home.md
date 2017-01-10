@@ -1,12 +1,18 @@
 The `unicode_traits` classes and functions are in namespace `unicons`.  
 
+### Enumerations
+
+[conv_errc](conv_errc)
+[encoding](encoding)
+
 ### Classes
 
 [sequence_generator](sequence_generator)
 
 ### Functions
 
-[convert](convert)  
+[convert](convert) 
+[detect_encoding](detect_encoding) 
 [is_high_surrogate](is_high_surrogate) 
 [is_low_surrogate](is_low_surrogate) 
 [is_surrogate](is_surrogate) 
