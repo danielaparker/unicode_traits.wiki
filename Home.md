@@ -4,6 +4,7 @@ The `unicode_traits` classes and functions are in namespace `unicons`.
 
 [conv_errc](conv_errc)  
 [encoding](encoding)  
+[encoding_errc](encoding_errc)  
 
 ### Classes
 
@@ -17,6 +18,7 @@ The `unicode_traits` classes and functions are in namespace `unicons`.
 [is_low_surrogate](is_low_surrogate)  
 [is_surrogate](is_surrogate)  
 [sequence_at](sequence_at)  
+[skip_bom](skip_bom)   
 [u32_length](u32_length)   
 [u8_length](u8_length)   
 [validate](validate)   
